@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 3,
+  "VersionName": "0.3.1-beta",
+  "FriendlyName": "INCLUX - Games Accessibility",
+  "Description": "Verifica as 28 regras básicas das Game Accessibility Guidelines e cria um relatório em português.",
+  "Category": "Editor",
+  "CreatedBy": "INCLUX",
+  "CreatedByURL": "https://inclux.pt",
+  "EnabledByDefault": true,
+  "CanContainContent": true,
+  "Plugins": [
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true
+    }
+  ]
+}

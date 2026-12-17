@@ -1,0 +1,39 @@
+INCLUX - Games Accessibility
+Licença de utilização da versão beta 0.3.1
+
+Copyright (c) 2026 Rafael Matos (INCLUX). Todos os direitos reservados.
+
+Ao instalar ou usar este plugin, aceita estes termos.
+
+1. O que pode fazer
+   - Instalar e usar o plugin, sem custos, para analisar os jogos que desenvolve,
+     durante a GameJam de Natal da ESTG (Politécnico de Leiria) e enquanto durar
+     o teste desta versão beta.
+   - Partilhá-lo com os membros da sua equipa, dentro do projeto do jogo.
+   - Os relatórios que o plugin cria são seus e pode usá-los como quiser.
+
+2. O que não pode fazer
+   - Vender, alugar, publicar ou distribuir o plugin, no todo ou em parte.
+   - Alterar o plugin ou usá-lo para criar outro produto.
+   - Descompilar ou fazer engenharia inversa do plugin, exceto nos casos que a
+     lei permite expressamente.
+   - Retirar ou alterar este aviso de direitos.
+
+3. Versão beta, sem garantia
+   O plugin é fornecido tal como está. É uma versão de teste e pode ter erros.
+   Não garante que um jogo é acessível nem que cumpre a lei: para isso, teste o
+   jogo com pessoas com incapacidade. Faça uma cópia de segurança do projeto
+   antes de instalar. Na medida em que a lei o permite, o titular não responde por
+   danos resultantes do uso do plugin.
+
+4. Os seus dados
+   O plugin funciona só no seu computador. Não envia dados do projeto para a
+   INCLUX nem para outras entidades.
+
+5. Fim da licença
+   Se não cumprir estes termos, a licença termina e deve desinstalar o plugin.
+
+6. Lei aplicável
+   Estes termos regem-se pela lei portuguesa.
+
+Contacto: geral@inclux.pt · https://inclux.pt
